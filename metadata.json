@@ -1,0 +1,6 @@
+{
+  "name": "مسار قالمة",
+  "description": "تطبيق تنقل وملاحة جغرافية يعتمد على GPS لولاية قالمة والمدن الجزائرية مع مسارات بين الولايات وخرائط محلية ووضع عدم الاتصال",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
